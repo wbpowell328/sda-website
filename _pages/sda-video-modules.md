@@ -13,6 +13,7 @@ date: 2026-08-22
   <li><a href="#problem-framing-and-modeling"><strong>Problem framing and modeling</strong></a></li>
   <li><a href="#designing-policies"><strong>Designing policies</strong></a></li>
   <li><a href="#additional-topics"><strong>Additional topics</strong></a></li>
+  <li><a href="#sda-presentations-by-bit-bros"><strong>SDA presentations by Bit Bros</strong></a></li>
 </ul>
 
 <style>
@@ -434,6 +435,23 @@ date: 2026-08-22
       <strong>Predecessor modules:</strong> DLA I<br />
       <strong>Technical level:</strong> Modest<br />
       <strong>Time:</strong> 5:04 &nbsp;·&nbsp; <strong>Posted:</strong> September 3, 2026 &nbsp;&middot;&nbsp; <strong>Slides:</strong> <a href="https://tinyurl.com/SDAslides26">.pptx</a>
+    </p>
+  </div>
+</div>
+
+<h2 id="sda-presentations-by-bit-bros">SDA presentations by Bit Bros</h2>
+
+<p>Bit Bros is the team of Adam DeJans (currently at Amazon) and John Elam (currently at Toyota) who bring a wealth of industry experience combined with a deep understanding of the universal modeling framework for sequential decision analytics. Their first talk, a two-hour overview of the universal modeling framework, was very well received, so I have decided to add their material to the SDA video library.</p>
+
+<div class="video-module">
+  <img src="/assets/images/sda-video-modules/image27.png"
+       alt="SDA video module thumbnail" class="video-module-img" />
+  <div class="video-module-text">
+    <h3><a href="https://tinyurl.com/AdamSDAvideoDec2026">Decisions Under Uncertainty: Modeling Sequential Decisions &amp; Policy Design</a></h3>
+    <p><strong>Summary:</strong> This presentation by Adam DeJans is a complete overview of the universal modeling framework, covering the four classes of policies. It includes a very nice discussion of parameter tuning, which is of tremendous practical importance. Applications are sprinkled throughout the talk.</p>
+    <p class="video-module-meta">
+      <strong>Predecessor modules:</strong> None<br />
+      <strong>Technical level:</strong> Modest
     </p>
   </div>
 </div>
