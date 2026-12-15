@@ -451,7 +451,8 @@ date: 2026-08-22
     <p><strong>Summary:</strong> This presentation by Adam DeJans is a complete overview of the universal modeling framework, covering the four classes of policies. It includes a very nice discussion of parameter tuning, which is of tremendous practical importance. Applications are sprinkled throughout the talk.</p>
     <p class="video-module-meta">
       <strong>Predecessor modules:</strong> None<br />
-      <strong>Technical level:</strong> Modest
+      <strong>Technical level:</strong> Modest<br />
+      <strong>Time:</strong> 2 hrs &nbsp;·&nbsp; <strong>Posted:</strong> December 15, 2026
     </p>
   </div>
 </div>
