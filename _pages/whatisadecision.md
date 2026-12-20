@@ -68,7 +68,7 @@ Decisions arise in a variety of settings.  Communities that study the science o
 
 8.  **Labeling/identification/estimation -** We may be asked to name a disease, identify a plant, or estimate tomorrow's load on the power grid. Other examples include judicial decisions, award winners, and employee assessments.
 
-9.  **Features and behaviors** - How to design a product, what features a software package should have, what services should be provided to a customer, and whether or not to be polite. This might also include a student's choice of major, which determines the skills they will graduate with.
+9.  **Features and behaviors** - How to design a product, what features a software package should have, what services should be provided to a customer, and whether or not to be polite. This might also include a student's choice of major, which determines the skills they will graduate with. This decision also covers the choice of tools, whether they are software or hardware, since tools are characterized by features and behaviors.
 
 10. **Deciding what to decide** - In most real applications, the number of potential decisions (that is, anywhere we face a choice) can be quite large.  We have to prioritize which decisions have the greatest economic value to justify doing any formal analysis.
 
